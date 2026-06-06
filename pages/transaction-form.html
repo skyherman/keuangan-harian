@@ -1,0 +1,17 @@
+<section class="page" data-page-title="Tambah Transaksi" data-page-kicker="Form">
+  <form id="transaction-form" class="panel grid gap-4 p-4" autocomplete="off">
+    <input id="transaction-id" type="hidden">
+    <div class="grid gap-4 md:grid-cols-2">
+      <label class="field">Tanggal<input id="transaction-date" type="date" required class="field-input"></label>
+      <label class="field">Tipe<select id="transaction-type" required class="field-input"><option value="expense">Pengeluaran</option><option value="income">Pemasukan</option></select></label>
+      <label class="field">Kategori<select id="transaction-category" required class="field-input"></select></label>
+      <label class="field">Metode Pembayaran<select id="transaction-payment" required class="field-input"></select></label>
+      <label class="field">Nominal<input id="transaction-amount" type="number" min="1" step="100" required class="field-input" placeholder="50000"></label>
+      <label class="field">Catatan<input id="transaction-note" maxlength="90" class="field-input" placeholder="Contoh: makan siang"></label>
+    </div>
+    <div class="flex flex-col gap-2 sm:flex-row">
+      <button type="submit" class="h-11 rounded-md bg-primary px-5 text-sm font-bold text-white hover:bg-blue-700">Simpan</button>
+      <button type="button" data-nav="transactions" class="h-11 rounded-md border border-line bg-white px-5 text-sm font-bold hover:border-primary">Batal</button>
+    </div>
+  </form>
+</section>

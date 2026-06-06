@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cashflow Harian</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#172033",
+            muted: "#667085",
+            line: "#d9e0ea",
+            paper: "#f6f8fb",
+            primary: "#2563eb",
+            success: "#0f9f6e",
+            danger: "#dc4646",
+            warning: "#b7791f"
+          },
+          boxShadow: {
+            soft: "0 14px 36px rgba(23, 32, 51, 0.08)"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+<body class="bg-paper text-ink">
+  <div class="min-h-screen lg:grid lg:grid-cols-[280px_minmax(0,1fr)]">
+    <aside id="sidebar-container" class="hidden border-r border-line bg-white lg:block"></aside>
+    <div class="min-w-0">
+      <header id="topbar-container" class="sticky top-0 z-30 border-b border-line bg-white/95 backdrop-blur"></header>
+      <main id="app-content" class="mx-auto w-full max-w-7xl px-4 py-5 sm:px-6 lg:px-8" tabindex="-1"></main>
+      <nav id="mobile-nav-container" class="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white lg:hidden"></nav>
+    </div>
+  </div>
+
+  <div id="toast-root" class="fixed right-4 top-4 z-50 grid gap-2"></div>
+
+  <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/45 px-4" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="w-full max-w-md rounded-lg bg-white p-5 shadow-soft">
+      <h2 id="confirm-title" class="text-lg font-bold">Konfirmasi</h2>
+      <p id="confirm-message" class="mt-2 text-sm leading-6 text-muted"></p>
+      <div class="mt-5 grid grid-cols-2 gap-2">
+        <button id="confirm-cancel" type="button" class="h-11 rounded-md border border-line bg-white px-4 text-sm font-bold hover:border-primary focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">Batal</button>
+        <button id="confirm-accept" type="button" class="h-11 rounded-md bg-danger px-4 text-sm font-bold text-white hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-danger focus:ring-offset-2">Hapus</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/45 px-4" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div class="w-full max-w-lg rounded-lg bg-white p-5 shadow-soft">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <p class="text-xs font-bold uppercase text-primary">Detail</p>
+          <h2 id="detail-title" class="mt-1 text-lg font-bold">Transaksi</h2>
+        </div>
+        <button id="detail-close" type="button" class="grid h-10 w-10 place-items-center rounded-md border border-line text-lg font-bold hover:border-primary focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2" aria-label="Tutup detail transaksi">x</button>
+      </div>
+      <dl id="detail-content" class="mt-5 grid gap-3"></dl>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/menu.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

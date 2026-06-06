@@ -1,0 +1,35 @@
+<section class="page" data-page-title="Transaksi" data-page-kicker="Daftar">
+  <div class="panel p-4">
+    <div class="grid gap-3 lg:grid-cols-[1fr_180px_180px]">
+      <input id="transaction-search" type="search" class="field-input" placeholder="Cari catatan, kategori, metode">
+      <select id="transaction-type-filter" class="field-input">
+        <option value="all">Semua tipe</option>
+        <option value="income">Pemasukan</option>
+        <option value="expense">Pengeluaran</option>
+      </select>
+      <button type="button" data-nav="transaction-form" class="h-11 rounded-md bg-primary px-4 text-sm font-bold text-white hover:bg-blue-700">Tambah Transaksi</button>
+    </div>
+  </div>
+  <section class="panel">
+    <div class="flex items-center justify-between border-b border-line p-4">
+      <h3 class="text-lg font-bold">Semua Transaksi</h3>
+      <p id="transaction-count" class="text-sm font-semibold text-muted">0 data</p>
+    </div>
+    <div id="transaction-empty" class="hidden p-8 text-center text-sm text-muted">Belum ada transaksi.</div>
+    <div class="table-scroll">
+      <table class="w-full min-w-[760px] text-left text-sm">
+        <thead class="bg-slate-50 text-xs uppercase text-muted">
+          <tr>
+            <th class="px-4 py-3">Tanggal</th>
+            <th class="px-4 py-3">Kategori</th>
+            <th class="px-4 py-3">Metode</th>
+            <th class="px-4 py-3">Catatan</th>
+            <th class="px-4 py-3 text-right">Nominal</th>
+            <th class="px-4 py-3 text-right">Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="transaction-table"></tbody>
+      </table>
+    </div>
+  </section>
+</section>

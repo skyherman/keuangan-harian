@@ -1,0 +1,15 @@
+<section class="page" data-page-title="Metode Pembayaran" data-page-kicker="Master Data">
+  <div class="grid gap-5 lg:grid-cols-[360px_minmax(0,1fr)]">
+    <form id="payment-form" class="panel grid gap-4 p-4" autocomplete="off">
+      <h3 id="payment-form-title" class="text-lg font-bold">Tambah Metode</h3>
+      <input id="payment-id" type="hidden">
+      <label class="field">Nama<input id="payment-name" required class="field-input" placeholder="E-Wallet"></label>
+      <label class="field">Tipe<select id="payment-type" required class="field-input"><option>Cash</option><option>Bank</option><option>Card</option><option>Wallet</option></select></label>
+      <button type="submit" class="h-11 rounded-md bg-primary px-4 text-sm font-bold text-white hover:bg-blue-700">Simpan</button>
+    </form>
+    <section class="panel">
+      <div class="border-b border-line p-4"><h3 class="text-lg font-bold">Daftar Metode</h3></div>
+      <div id="payment-list" class="grid gap-3 p-4"></div>
+    </section>
+  </div>
+</section>

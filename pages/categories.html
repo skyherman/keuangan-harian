@@ -1,0 +1,16 @@
+<section class="page" data-page-title="Kategori" data-page-kicker="Master Data">
+  <div class="grid gap-5 lg:grid-cols-[360px_minmax(0,1fr)]">
+    <form id="category-form" class="panel grid gap-4 p-4" autocomplete="off">
+      <h3 id="category-form-title" class="text-lg font-bold">Tambah Kategori</h3>
+      <input id="category-id" type="hidden">
+      <label class="field">Nama<input id="category-name" required class="field-input" placeholder="Makan"></label>
+      <label class="field">Tipe<select id="category-type" required class="field-input"><option value="expense">Pengeluaran</option><option value="income">Pemasukan</option></select></label>
+      <label class="field">Warna<input id="category-color" type="color" required class="field-input h-12 p-1" value="#2563eb"></label>
+      <button type="submit" class="h-11 rounded-md bg-primary px-4 text-sm font-bold text-white hover:bg-blue-700">Simpan</button>
+    </form>
+    <section class="panel">
+      <div class="border-b border-line p-4"><h3 class="text-lg font-bold">Daftar Kategori</h3></div>
+      <div id="category-list" class="grid gap-3 p-4"></div>
+    </section>
+  </div>
+</section>

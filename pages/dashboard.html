@@ -1,0 +1,38 @@
+<section class="page" data-page-title="Dashboard" data-page-kicker="Ringkasan">
+  <div class="grid gap-3 md:grid-cols-4">
+    <article class="panel p-4">
+      <p class="text-sm font-semibold text-muted">Saldo</p>
+      <p id="summary-balance" class="mt-2 text-2xl font-bold">Rp0</p>
+    </article>
+    <article class="panel p-4">
+      <p class="text-sm font-semibold text-muted">Pemasukan</p>
+      <p id="summary-income" class="mt-2 text-2xl font-bold text-success">Rp0</p>
+    </article>
+    <article class="panel p-4">
+      <p class="text-sm font-semibold text-muted">Pengeluaran</p>
+      <p id="summary-expense" class="mt-2 text-2xl font-bold text-danger">Rp0</p>
+    </article>
+    <article class="panel p-4">
+      <p class="text-sm font-semibold text-muted">Budget Terpakai</p>
+      <p id="summary-budget" class="mt-2 text-2xl font-bold">0%</p>
+    </article>
+  </div>
+  <div class="grid gap-5 lg:grid-cols-[minmax(0,1fr)_360px]">
+    <section class="panel p-4">
+      <div class="grid gap-3 sm:flex sm:flex-wrap sm:items-center sm:justify-between">
+        <h3 class="text-lg font-bold">Arus Kas 14 Hari</h3>
+        <div class="flex flex-wrap items-center gap-3 text-xs font-bold text-muted">
+          <span class="inline-flex items-center gap-1"><i class="h-3 w-3 rounded-sm bg-success"></i>Pemasukan</span>
+          <span class="inline-flex items-center gap-1"><i class="h-3 w-3 rounded-sm bg-danger"></i>Pengeluaran</span>
+        </div>
+      </div>
+      <div class="mt-4 h-64">
+        <canvas id="cashflow-chart" class="h-full w-full" aria-label="Grafik arus kas"></canvas>
+      </div>
+    </section>
+    <section class="panel p-4">
+      <h3 class="text-lg font-bold">Transaksi Terbaru</h3>
+      <div id="recent-transactions" class="mt-4 grid gap-3"></div>
+    </section>
+  </div>
+</section>
